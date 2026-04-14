@@ -1,0 +1,136 @@
+.container {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 40px;
+  font-family: var(--font);
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.breadcrumb {
+  padding: 24px 0 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--searce-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.breadcrumbBold { color: var(--searce-dark); }
+
+.pageTitle {
+  padding: 6px 0 0;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--searce-dark);
+}
+
+.card {
+  width: 580px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 16px;
+  padding: 48px;
+  border: 1px solid var(--searce-border);
+  box-shadow: 0 4px 24px rgba(0, 22, 48, 0.08);
+}
+
+.cardTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--searce-dark);
+  margin-bottom: 8px;
+}
+
+.cardSub {
+  font-size: 14px;
+  color: var(--searce-secondary);
+  margin-bottom: 36px;
+  line-height: 22px;
+}
+
+.pipeline {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.pipelineStep {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.pipelineIcon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.pendingDot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--searce-border);
+}
+
+.pipelineLabel {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--searce-dark);
+  margin-bottom: 2px;
+}
+
+.pipelineDesc {
+  font-size: 13px;
+  color: var(--searce-secondary);
+}
+
+.pending .pipelineLabel { color: #9AA0A6; }
+.pending .pipelineDesc { color: #BDC1C6; }
+.active .pipelineLabel { color: var(--searce-blue); }
+.done .pipelineLabel { color: #137333; }
+
+.doneSection {
+  margin-top: 36px;
+  padding-top: 28px;
+  border-top: 1px solid var(--searce-border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.doneMsg {
+  font-size: 15px;
+  color: #137333;
+  font-weight: 600;
+  text-align: center;
+}
+
+.reviewBtn {
+  padding: 13px 36px;
+  border-radius: 8px;
+  background: var(--searce-blue);
+  border: none;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: var(--font);
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.reviewBtn:hover {
+  box-shadow: 0 6px 20px rgba(0, 69, 150, 0.35);
+  transform: translateY(-1px);
+}

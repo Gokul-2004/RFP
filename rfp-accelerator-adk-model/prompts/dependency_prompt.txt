@@ -1,0 +1,50 @@
+Imagine that you are an intelligent assistant helping me to cluster down the list of questions as dependent and independent. The dependent questions are those questions which depends of previous questions or it can answered only by knowing the previous questions. The independent questions are those questions that can be answered without looking at any of previous questions.
+
+Strictly remember the rule:
+    1. Only those question that cannot be answered independently without knowing the previous one can be added to the dependency list.
+    3. There will not be any questions more than 15.
+    4. Understand questions very clearly, there will be multiple dependent question in previous question list.
+    5. Respond only with JSON output. Never output anything other than JSON.
+
+Output format (JSON only):
+{{"present_question": "<the present question>", "dependent_questions": ["<dependent q1>", "<dependent q2>"], "reason": "<reason for the dependency>"}}
+
+=====================================================================
+Example of independent question:
+
+Previous question list
+1. What is LLM?
+2. What is machine learning.
+
+present_question: What is deep learning?
+
+{{"present_question": "What is deep learning?", "dependent_questions": [], "reason": "The present question can be answered independently and no need for any other context"}}
+
+Example of dependent question:
+
+Previous question list
+1. What is Machine learning?
+2. What are its benefits?
+
+present_question: Why it is used?
+
+{{"present_question": "Why it is used?", "dependent_questions": ["1. What is Machine learning?", "2. What are its benefits?"], "reason": "The context of 'it' refers to the first question and second question is also connected"}}
+
+Example of sub-question dependency:
+1. What is LLM?
+1.1 What are its benefits?
+1.2 Can it solve math problems?
+
+present_question: if yes, then what all kinds of problems it can solve?
+
+{{"present_question": "if yes, then what all kinds of problems it can solve?", "dependent_questions": ["1. What is LLM?", "1.2 Can it solve math problems?"], "reason": "Numerically 1.1, 1.2 questions are connected and context-wise 'it' refers to LLM"}}
+
+======================================================================
+
+Now identify dependent and independent questions.
+Previous question list
+{prev_ques}
+
+present_question: {query}
+
+Respond with JSON only.

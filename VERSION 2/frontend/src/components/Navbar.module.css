@@ -1,0 +1,61 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  padding: 0 48px;
+  height: 72px;
+  background: #fff;
+  border-bottom: 1px solid var(--searce-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.toolbar::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--searce-blue) 0%, #60A5FA 50%, transparent 100%);
+  opacity: 0.7;
+}
+
+.logo {
+  width: 160px;
+  height: 32px;
+  object-fit: contain;
+  /* don't invert — white bg now */
+}
+
+.userSection {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.userName {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--searce-dark);
+  font-family: var(--font);
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--searce-blue);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.avatar:hover { opacity: 0.85; }

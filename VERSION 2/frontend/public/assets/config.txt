@@ -1,0 +1,2 @@
+baseURL = https://gokul-rfpaccelerator-backend-6xwwhvocqa-uc.a.run.app
+aiModelBaseUrl = https://gokul-rfpaccelerator-model-6xwwhvocqa-uc.a.run.app

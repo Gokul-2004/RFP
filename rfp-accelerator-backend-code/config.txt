@@ -1,0 +1,11 @@
+model_error_msg=The model took too long to respond.
+time_per_question=1
+project_id=aai-ps1-sandbox
+project_name=aai-ps1-sandbox
+environment=dev
+frontend_url=https://gokul-rfpaccelerator-frontend-6xwwhvocqa-uc.a.run.app
+token_timeout=3
+erid_length=6
+time_per_question_running=1
+secret_name=rfp-jwt-secret
+database_details=rfp-db-secret

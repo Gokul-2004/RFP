@@ -1,0 +1,5 @@
+logsBucket: "app-engine-logs-bucket"
+steps:
+- name: "gcr.io/cloud-builders/gcloud"
+  args: ["app", "deploy", "--project", "aai-ps1-sandbox"]
+timeout: "1600s"
